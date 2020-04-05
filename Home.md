@@ -1,4 +1,3 @@
-* Русский
-  * Пункт1
-  * Пункт2
-* English
+<details><summary>Abc</summary>
+Some Text
+</details>
