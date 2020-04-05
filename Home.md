@@ -1,1 +1,4 @@
-Welcome to the vk_dev wiki!
+* Русский
+  * Пункт1
+  * Пункт2
+* English
