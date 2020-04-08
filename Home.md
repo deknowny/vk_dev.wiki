@@ -12,7 +12,7 @@
         <li><a href="https://github.com/Rhinik/vk_dev/wiki/Гайд-по-содержимому#Запросы-к-api">Запросы к API</a></li>
         <li><a href="https://github.com/Rhinik/vk_dev/wiki/Гайд-по-содержимому#LongPoll">LongPoll</a></li>
         <li><a href="https://github.com/Rhinik/vk_dev/wiki/Гайд-по-содержимому#Клавиатура">Клавиатура</a></li>
-        <li><a href="https://github.com/Rhinik/vk_dev/wiki/Гайд-по-содержимому#Инсутременты">Инструменты</a></li>
+        <li><a href="https://github.com/Rhinik/vk_dev/wiki/Гайд-по-содержимому#Инструменты">Инструменты</a></li>
     </ul>
 </details>
 
